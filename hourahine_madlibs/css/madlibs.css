@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Guides:wght@400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Short+Stack&display=swap');
+
+.edu-au-vic-wa-nt-guides-typing,
+h1,
+h6,
+h2,
+h4 {
+  font-family: "Edu AU VIC WA NT Guides", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: #8b9c15;
+}
+
+h1 {
+  text-shadow: 0 0 3px #325339;
+}
+
+.short-stack-regular,
+p,
+h3 {
+  font-family: "Short Stack", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: #8b9c15;
+}
+
+.change {
+  background-color: #4e3076;
+  filter: drop-shadow(8px 8px 6px #820000);
+}
+
+body {
+  background-color: #820000;
+  color: #8b9c15;
+}
+
+:root {
+  --bs-primary: #325339;
+  --bs-primary-rgb: 50, 83, 57;
+}
+
+section {
+  margin: 50px;
+  background-color: #4e3076;
+}
+
+header,
+main {
+  background-color: #820000;
+  color: white;
+  text-align: center;
+}
+
+.field {
+  background-color: #4e3076;
+  color: deepskyblue;
+  text-align: center;
+}
+
+#scroll-container {
+  border: 3px solid black;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+#scroll-text {
+  /* animation properties */
+  -moz-transform: translateX(100%);
+  -webkit-transform: translateX(100%);
+  transform: translateX(100%);
+
+  -moz-animation: my-animation 15s linear infinite;
+  -webkit-animation: my-animation 15s linear infinite;
+  animation: my-animation 15s linear infinite;
+}
+
+/* for Firefox */
+@-moz-keyframes my-animation {
+  from {
+    -moz-transform: translateX(100%);
+  }
+
+  to {
+    -moz-transform: translateX(-100%);
+  }
+}
+
+/* for Chrome */
+@-webkit-keyframes my-animation {
+  from {
+    -webkit-transform: translateX(100%);
+  }
+
+  to {
+    -webkit-transform: translateX(-100%);
+  }
+}
+
+@keyframes my-animation {
+  from {
+    -moz-transform: translateX(100%);
+    -webkit-transform: translateX(100%);
+    transform: translateX(100%);
+  }
+
+  to {
+    -moz-transform: translateX(-100%);
+    -webkit-transform: translateX(-100%);
+    transform: translateX(-100%);
+  }
+}
+
+
+footer {
+  background-color: maroon;
+  color: white;
+  text-align: left;
+}
